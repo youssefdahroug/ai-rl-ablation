@@ -2,6 +2,8 @@
 
 Day 19 of my daily AI project challenge.
 
+![Day 19 demo card](demo.png)
+
 I trained a DQN on `CartPole-v1` from scratch, then removed one component at a time and
 re-ran the whole thing on 5 seeds to see which parts of the recipe are doing the work.
 
@@ -92,7 +94,7 @@ python make_demo.py      # writes demo.png
 | `aggregate.py` | mean, sd, best return and solve counts across seeds → `results_summary.json` |
 | `make_demo.py` | renders the demo card from `results_summary.json` |
 | `results_summary.json` | every seed's learning curve plus the summary statistics |
-| `demo.png` | the card above, 1280×860 |
+| `demo.png` | the demo card, 1280×860 |
 
 ## What I learned
 
